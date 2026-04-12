@@ -1,33 +1,44 @@
-AI Engineer with a passion for building intelligent systems and exploring the fascinating world of artificial intelligence.
+### hey, I'm Shaheer
 
-### **What I'm Focused On:**
+I build AI and backend systems.
 
-Currently diving deeper into Computer Vision and Generative AI!
+Final year AI student at Dawood University, Karachi.
 
-### **Skills:**
+Right now I'm building a smart job tracker. ( Django + Next.js)
 
-* **Programming Languages:** Python, JavaScript
-* **AI/ML Libraries & Frameworks:** scikit-learn, PyTorch, Langchain
-* **AI/ML Platforms:** Azure ML, IBM Watsonx.ai
-* **Backend Development:** FastAPI
-* **Databases:** PostgreSQL, SQLite, MongoDB, Chromadb
-* **Other Technologies:** Git, Jupyter Notebook
-* **Data Analysis:** Pandas, NumPy, Seaborn
+It tracks your applications and uses that data to tell you
+what to do next: where to follow up, what's going cold, where
+to shift your strategy. Basically the tool I wished existed
+while applying to jobs.
 
-### **Check out some of my favorite projects:**
+I'm the type who gets something working and then reads about it. Not because I have to, just because the gap between
+"it works" and "I understand why it works" bothers me.
 
-* **NutriScan:** [Link to Repository](https://github.com/Shaheer04/nutriscan)
-* **Budget Buddy:** [Link to Repository](https://github.com/Shaheer04/BudgetBuddy)
-* **Inventory Tracker:** [Link to Repository](https://github.com/Shaheer04/Inventory-Tracker)
+---
 
-### **Learning Journey:**
+**what I'm working with right now**
 
-I'm continuously expanding my knowledge in AI through self-study, online courses, and hands-on projects. 
+- Django, Next.js, PostgreSQL
+- Python, FastAPI, LangChain, ChromaDB
+- PyTorch, scikit-learn, XGBoost
+- GitHub Actions, Docker
 
-For a comprehensive overview of my skills and expperience, please refer to my [CV](https://github.com/Shaheer04/CV/blob/main/Shaheer's%20CV%20AI.pdf)
+**what I've built**
 
-### **Connect with me:**
+- Job Tracker — Django + Next.js, AI-guided application strategy
+- Legal RAG system — hybrid retrieval, 300+ page docs, 85%+ accuracy
+- NutriScan — custom CNN for Pakistani food recognition, Azure ML
+- ExplainHub — explain any GitHub repo with Gemini + Mermaid diagrams
+- NoCap — browser extension, real-time fact-checking with Gemini
 
-[![LinkedIn](https://img.shields.io/badge/-ShaheerJamal-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/shaheerjamal)
-[![Email](https://img.shields.io/badge/-shaheer.jamal@outlook.com-red?style=flat-square&logo=gmail)](mailto:shaheer.jamal@outlook.com)
-[![GitHub](https://img.shields.io/badge/-Shaheer04-black?style=flat-square&logo=github)](https://github.com/Shaheer04)
+full list → github.com/Shaheer04
+
+---
+
+**where to find me**
+
+portfolio  →  shaheer04.github.io
+linkedin   →  linkedin.com/in/shaheerjamal
+
+open to AI/ML and backend roles. on-site, Karachi.
+  
