@@ -1,25 +1,23 @@
 ### hey, I'm Shaheer
 
-I build multi-tenant backend infrastructure and applied AI agents.
+I build backend infrastructure and applied AI systems.
 
-Right now I'm an AI Software Engineer on the core team at **Codet** (a stealth AI startup), shipping across **TypeScript, Python, and Rust**.
+Right now I'm an AI Software Engineer on the core team at a **stealth AI startup**, working across **TypeScript, Python, and Rust**. Most of my recent code lives in private org repos, focused on multi-tenant backend services on Kubernetes, event-driven gRPC microservices, rate limiting, authorization, and modular AI agents.
 
-Most of my code over the past 6+ months lives in private repos: multi-tenant services on Kubernetes (Debezium CDC over YugabyteDB and idempotent gRPC), token-bucket rate limiting, custom-role RBAC/PBAC, and AI agents that benchmark infrastructure configs. Our CDC trigger pipeline holds sub-second median latency at 100+ events/s with zero lost or duplicate runs across 187k+ events, even during pod failures.
-
-Pre-launch R&D moves fast and plenty of prototypes get scrapped when they don't hold up under load. I'm the type who gets something working and then reads the paper or database internals behind it, because the gap between *"it works"* and *"I know why it works (and how it breaks)"* bothers me.
+Early-stage AI R&D moves fast and plenty of prototypes get scrapped when an idea doesn't hold up. I'm the type who gets something working and then reads the paper or systems internals behind it, because the gap between *"it works"* and *"I know why it works (and how it breaks)"* bothers me.
 
 ---
 
 **day-to-day stack**
 
 - **languages:** TypeScript, Python, Rust, SQL
-- **systems & backend:** gRPC, FastAPI, Debezium (CDC), multi-tenancy, idempotency, token-bucket rate limiting, RBAC/PBAC
-- **data & infra:** PostgreSQL, YugabyteDB, Neo4j, Redis, Kubernetes (GCP), Docker, GitHub Actions
-- **ai & agents:** plugin-based LLM agents, LangGraph, Graph RAG, Model Context Protocol (MCP), hybrid dense + BM25 search
+- **systems & backend:** gRPC, FastAPI, event-driven microservices, multi-tenancy, rate limiting, RBAC/PBAC
+- **data & infra:** PostgreSQL, Neo4j, Redis, Kubernetes (GCP), Docker, GitHub Actions
+- **ai & agents:** modular LLM agents, LangGraph, Graph RAG, Model Context Protocol (MCP), hybrid dense + BM25 search
 
 ---
 
-**selected work**
+**selected public work**
 
 | project | system & outcome | stack |
 | :--- | :--- | :--- |
@@ -36,7 +34,6 @@ Pre-launch R&D moves fast and plenty of prototypes get scrapped when they don't 
 **where to find me**
 
 - **portfolio** -> [shaheer04.github.io](https://shaheer04.github.io)
-- **resume** -> [shaheer04.github.io/Shaheer's CV.pdf](https://shaheer04.github.io/Shaheer's%20CV.pdf)
 - **linkedin** -> [linkedin.com/in/shaheerjamal](https://www.linkedin.com/in/shaheerjamal/)
 - **email** -> [shaheer-jamal@outlook.com](mailto:shaheer-jamal@outlook.com)
 
